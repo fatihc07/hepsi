@@ -1,0 +1,75 @@
+/* 1. Row: Tam ekran 300px reklam banneri */
+.promo-banner {
+  height: 300px;
+  background: linear-gradient(135deg, #0f5132 0%, #198754 55%, #20c997 100%);
+}
+
+/* 3. Row: Yatay kayan kategori şeridi */
+.category-strip {
+  scrollbar-width: thin;
+}
+
+.category-card {
+  min-width: 140px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+}
+
+.category-card img {
+  width: 100%;
+  height: 95px;
+  object-fit: cover;
+}
+
+/* 4. Row: 8'e 4 kartların birbirine yakın köşeleri en az 15px yuvarlak */
+.spotlight-left {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.spotlight-right {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.spotlight-img {
+  width: 210px;
+  height: 170px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.spotlight-img-sm {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* 5. Row: Ürün kartları */
+.product-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.product-price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #198754;
+}
